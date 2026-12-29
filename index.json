@@ -1,5 +1,5 @@
 {
-  "generisano": "2026-12-27T10:04:32Z",
+  "generisano": "2026-12-29T10:46:27Z",
   "domen": {
     "lon": [
       18.45,
@@ -11,9 +11,9 @@
     ]
   },
   "dani": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
   ],
   "vrste": [
     "lampuga",
@@ -28,11 +28,11 @@
   "granica_dubine_panule_m": 50.0,
   "izvori": {
     "sst": {
-      "datum": "2026-12-26",
+      "datum": "2026-12-28",
       "rezolucija_km": 0.9
     },
     "hlorofil": {
-      "datum": "2026-12-26",
+      "datum": "2026-12-27",
       "senzor": "OLCI 300 m"
     },
     "struje": {
@@ -41,28 +41,12 @@
     "meteo": {
       "dostupan": true
     },
-    "hlorofil_pokrivanje": 0.46,
-    "pouzdanost": 0.71,
+    "hlorofil_pokrivanje": 0.9,
+    "pouzdanost": 1.0,
     "sst_greska_C": 0.02
   },
   "izobate": "izobate.geojson",
   "fajlovi": [
-    "lampuga_2026-12-27.geojson",
-    "trupac_2026-12-27.geojson",
-    "plamida_2026-12-27.geojson",
-    "tuna_2026-12-27.geojson",
-    "sabljarka_2026-12-27.geojson",
-    "gof_2026-12-27.geojson",
-    "strelka_2026-12-27.geojson",
-    "lica_2026-12-27.geojson",
-    "lampuga_2026-12-28.geojson",
-    "trupac_2026-12-28.geojson",
-    "plamida_2026-12-28.geojson",
-    "tuna_2026-12-28.geojson",
-    "sabljarka_2026-12-28.geojson",
-    "gof_2026-12-28.geojson",
-    "strelka_2026-12-28.geojson",
-    "lica_2026-12-28.geojson",
     "lampuga_2026-12-29.geojson",
     "trupac_2026-12-29.geojson",
     "plamida_2026-12-29.geojson",
@@ -70,6 +54,22 @@
     "sabljarka_2026-12-29.geojson",
     "gof_2026-12-29.geojson",
     "strelka_2026-12-29.geojson",
-    "lica_2026-12-29.geojson"
+    "lica_2026-12-29.geojson",
+    "lampuga_2026-12-30.geojson",
+    "trupac_2026-12-30.geojson",
+    "plamida_2026-12-30.geojson",
+    "tuna_2026-12-30.geojson",
+    "sabljarka_2026-12-30.geojson",
+    "gof_2026-12-30.geojson",
+    "strelka_2026-12-30.geojson",
+    "lica_2026-12-30.geojson",
+    "lampuga_2026-12-31.geojson",
+    "trupac_2026-12-31.geojson",
+    "plamida_2026-12-31.geojson",
+    "tuna_2026-12-31.geojson",
+    "sabljarka_2026-12-31.geojson",
+    "gof_2026-12-31.geojson",
+    "strelka_2026-12-31.geojson",
+    "lica_2026-12-31.geojson"
   ]
 }
