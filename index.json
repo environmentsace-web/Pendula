@@ -1,5 +1,5 @@
 {
-  "generisano": "2027-01-01T10:57:28Z",
+  "generisano": "2027-01-02T10:12:04Z",
   "domen": {
     "lon": [
       18.45,
@@ -11,9 +11,9 @@
     ]
   },
   "dani": [
-    "2027-01-01",
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04"
   ],
   "vrste": [
     "lampuga",
@@ -28,7 +28,7 @@
   "granica_dubine_panule_m": 50.0,
   "izvori": {
     "sst": {
-      "datum": "2026-12-31",
+      "datum": "2027-01-01",
       "rezolucija_km": 0.9
     },
     "hlorofil": {
@@ -43,18 +43,10 @@
     },
     "hlorofil_pokrivanje": 0.78,
     "pouzdanost": 0.95,
-    "sst_greska_C": 0.07
+    "sst_greska_C": 0.25
   },
   "izobate": "izobate.geojson",
   "fajlovi": [
-    "lampuga_2027-01-01.geojson",
-    "trupac_2027-01-01.geojson",
-    "plamida_2027-01-01.geojson",
-    "tuna_2027-01-01.geojson",
-    "sabljarka_2027-01-01.geojson",
-    "gof_2027-01-01.geojson",
-    "strelka_2027-01-01.geojson",
-    "lica_2027-01-01.geojson",
     "lampuga_2027-01-02.geojson",
     "trupac_2027-01-02.geojson",
     "plamida_2027-01-02.geojson",
@@ -70,6 +62,14 @@
     "sabljarka_2027-01-03.geojson",
     "gof_2027-01-03.geojson",
     "strelka_2027-01-03.geojson",
-    "lica_2027-01-03.geojson"
+    "lica_2027-01-03.geojson",
+    "lampuga_2027-01-04.geojson",
+    "trupac_2027-01-04.geojson",
+    "plamida_2027-01-04.geojson",
+    "tuna_2027-01-04.geojson",
+    "sabljarka_2027-01-04.geojson",
+    "gof_2027-01-04.geojson",
+    "strelka_2027-01-04.geojson",
+    "lica_2027-01-04.geojson"
   ]
 }
